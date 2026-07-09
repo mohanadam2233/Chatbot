@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@layer utilities {
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .scrollbar-none {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
+/* Force Markdown elements to have spacing */
+.prose p {
+    margin-top: 1rem !important;
+    margin-bottom: 1rem !important;
+}
+
+.prose ul, .prose ol {
+    margin-left: 1.5rem !important;
+    padding-left: 1rem !important;
+    list-style: disc !important;
+}
+
+.prose li {
+    margin-bottom: 0.5rem !important;
+}
+
+.prose h3, .prose h4 {
+    font-weight: bold !important;
+    margin-top: 1.5rem !important;
+    margin-bottom: 0.75rem !important;
+    display: block !important;
+}
+
+/* Ensure the div itself respects whitespace */
+.prose {
+    white-space: normal !important;
+}
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient 6s ease infinite;
+}

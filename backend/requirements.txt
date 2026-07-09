@@ -1,0 +1,10 @@
+flask
+flask-cors
+chromadb
+Flask-SQLAlchemy
+google-genai
+sentence-transformers
+pypdf
+python-docx
+python-dotenv
+psycopg2-binary
